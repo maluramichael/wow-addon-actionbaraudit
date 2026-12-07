@@ -3,6 +3,7 @@
 <!-- links:start -->
 [![Support me on Ko-fi](https://malura.de/assets/badge/kofi.svg)](https://malura.de/go/kofi?ref=wow-addon-actionbaraudit)
 [![Check out my page](https://malura.de/assets/badge/malura.svg)](https://malura.de/go/site?ref=wow-addon-actionbaraudit)
+[![Join the Discord](https://malura.de/assets/badge/discord.svg)](https://malura.de/go/discord?ref=wow-addon-actionbaraudit)
 [![CurseForge](https://malura.de/badge/curseforge/actionbaraudit.svg)](https://www.curseforge.com/wow/addons/actionbaraudit)
 <!-- links:end -->
 
@@ -34,6 +35,8 @@ Open your spellbook (P) - you'll see two buttons in the top right:
 ### Minimap Button
 - **Left-click** - Scan action bars
 - **Right-click** - Open options
+
+Bugs, questions, ideas: come to the [Discord](https://malura.de/go/discord?ref=wow-addon-actionbaraudit).
 
 ## Installation
 
